@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "37206216520",
+    "project_id": "kanbanzinho-baec0",
+    "storage_bucket": "kanbanzinho-baec0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:37206216520:android:db4a96cc7ce4ee6e242d7d",
+        "android_client_info": {
+          "package_name": "com.wzn_final_boss.task"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCE8XIvn7jLQr4GeIGjakz4COcoE_hWJaU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
